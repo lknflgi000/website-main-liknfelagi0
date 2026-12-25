@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta name="color-scheme" content="dark" />
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="The official tfm0 website." />
+  <link rel="icon" type="image/png" href="/assets/favicon.png">
+  <title>Linkfelagi0</title>
+
+  <style>
+    /* This section handles the "Retro Look" without using old-school tags */
+    body {
+      background-color: #000000;
+      /* Black background */
+      color: #dfe7e7;
+      /* Off-white text */
+      font-family:
+        "Consolas", "Courier New", monospace;
+      /* Classic font */
+      line-height: 1.4;
+      margin: 20px;
+    }
+
+    a {
+      color: #559231;
+    }
+
+    /* Green links */
+    a:visited {
+      color: #559231;
+    }
+
+    /* Mimics the old <center> and <img> alignment */
+    .header-section {
+      text-align: center;
+      overflow: hidden;
+      /* Clears floating images */
+    }
+
+    .img-left {
+      float: left;
+      margin-right: 15px;
+    }
+
+    .img-right {
+      float: right;
+      margin-left: 15px;
+    }
+
+    .movie-link {
+      display: block;
+      text-align: left;
+      margin: 20px 0;
+    }
+
+    hr {
+      border: 1px solid #dfe7e7;
+    }
+
+    /* Keeps the definition list looking tidy */
+    dt {
+      font-weight: bold;
+      margin-top: 15px;
+    }
+
+    dd {
+      margin-left: 20px;
+      margin-bottom: 10px;
+    }
+
+    .date-stamp {
+      text-align: right;
+      /* font-style: italic; */
+    }
+
+    /* Utility to clear floats (modern version of <br clear="all">) */
+    .clear {
+      clear: both;
+    }
+
+    ul {
+      list-style-type: square;
+    }
+  </style>
+</head>
+
+<body>
+  
+  <header class="header-section">
+    <h1>Liknfelagi0</h1>
+  </header>
+
+  <p class="date-stamp">Last updated: 10-09-2026</p>
+
+  <div class="clear"></div>
+
+  <hr>
+
+  <section>
+    
+
+  <section>
+    <h2>Chat0</h2>
+  </section>
+
+  <br />
+
+  <!-- Remarkbox - Your readers want to communicate with you -->
+<div id="remarkbox-div">
+  <noscript>
+    <iframe id=remarkbox-iframe src="https://my.remarkbox.com/embed?rb_owner_key=6cb22958-6f40-4648-9dc4-c8093b68d26f&nojs=true&mode=dark" style="height:600px;width:100%;border:none!important" tabindex=0></iframe>
+  </noscript>
+</div>
+<script src="https://my.remarkbox.com/static/js/iframe-resizer/iframeResizer.min.js"></script>
+<script>
+  var rb_owner_key = "6cb22958-6f40-4648-9dc4-c8093b68d26f";
+  var thread_uri = window.location.href;
+  var thread_title = window.document.title;
+  var thread_fragment = window.location.hash;
+
+  // rb owner was here.
+  var rb_src = "https://my.remarkbox.com/embed" +
+      "?rb_owner_key=" + rb_owner_key +
+      "&thread_title=" + encodeURIComponent(thread_title) +
+      "&thread_uri=" + encodeURIComponent(thread_uri) +
+      "&mode=dark" +
+      thread_fragment;
+
+  function create_remarkbox_iframe() {
+    var ifrm = document.createElement("iframe");
+    ifrm.setAttribute("id", "remarkbox-iframe");
+    ifrm.setAttribute("scrolling", "no");
+    ifrm.setAttribute("src", rb_src);
+    ifrm.setAttribute("frameborder", "0");
+    ifrm.setAttribute("tabindex", "0");
+    ifrm.setAttribute("title", "Remarkbox");
+    ifrm.style.width = "100%";
+    document.getElementById("remarkbox-div").appendChild(ifrm);
+  }
+  create_remarkbox_iframe();
+  iFrameResize(
+    {
+      checkOrigin: ["https://my.remarkbox.com"],
+      inPageLinks: true,
+      initCallback: function(e) {e.iFrameResizer.moveToAnchor(thread_fragment)}
+    },
+    document.getElementById("remarkbox-iframe")
+  );
+</script>
+
+  <hr />
+</body>
+
+</html>
